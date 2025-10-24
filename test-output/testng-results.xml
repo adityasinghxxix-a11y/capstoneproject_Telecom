@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-22T14:48:56 IST" name="Default suite" finished-at="2025-10-22T14:49:20 IST" duration-ms="23936">
+    <groups>
+    </groups>
+    <test started-at="2025-10-22T14:48:56 IST" name="Default test" finished-at="2025-10-22T14:49:20 IST" duration-ms="23936">
+      <class name="com.TelecomProject.CP3_Telecom">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:48:55 IST" name="setupReport" finished-at="2025-10-22T14:48:56 IST" duration-ms="693" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method signature="addNewUser()[pri:1, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:48:56 IST" name="addNewUser" finished-at="2025-10-22T14:49:07 IST" duration-ms="11093" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addNewUser -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:07 IST" name="getResult" finished-at="2025-10-22T14:49:07 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addNewUser status=SUCCESS method=CP3_Telecom.addNewUser()[pri:1, instance:com.TelecomProject.CP3_Telecom@7817fd62] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="getProfile()[pri:2, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:07 IST" name="getProfile" finished-at="2025-10-22T14:49:09 IST" depends-on-methods="com.TelecomProject.CP3_Telecom.addNewUser" duration-ms="1425" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProfile -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:09 IST" name="getResult" finished-at="2025-10-22T14:49:09 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=getProfile status=SUCCESS method=CP3_Telecom.getProfile()[pri:2, instance:com.TelecomProject.CP3_Telecom@7817fd62] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="updateUser()[pri:3, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:09 IST" name="updateUser" finished-at="2025-10-22T14:49:10 IST" depends-on-methods="com.TelecomProject.CP3_Telecom.addNewUser" duration-ms="1438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateUser -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:10 IST" name="getResult" finished-at="2025-10-22T14:49:10 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=updateUser status=SUCCESS method=CP3_Telecom.updateUser()[pri:3, instance:com.TelecomProject.CP3_Telecom@7817fd62] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="loginUser()[pri:4, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:10 IST" name="loginUser" finished-at="2025-10-22T14:49:11 IST" duration-ms="1439" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginUser -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:11 IST" name="getResult" finished-at="2025-10-22T14:49:11 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginUser status=SUCCESS method=CP3_Telecom.loginUser()[pri:4, instance:com.TelecomProject.CP3_Telecom@7817fd62] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="addContact()[pri:5, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:11 IST" name="addContact" finished-at="2025-10-22T14:49:13 IST" depends-on-methods="com.TelecomProject.CP3_Telecom.loginUser" duration-ms="1448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addContact -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:13 IST" name="getResult" finished-at="2025-10-22T14:49:13 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addContact status=SUCCESS method=CP3_Telecom.addContact()[pri:5, instance:com.TelecomProject.CP3_Telecom@7817fd62] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="getContactList()[pri:6, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:13 IST" name="getContactList" finished-at="2025-10-22T14:49:14 IST" duration-ms="1410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getContactList -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:14 IST" name="getResult" finished-at="2025-10-22T14:49:14 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=getContactList status=SUCCESS method=CP3_Telecom.getContactList()[pri:6, instance:com.TelecomProject.CP3_Telecom@7817fd62] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="getContact()[pri:7, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:14 IST" name="getContact" finished-at="2025-10-22T14:49:16 IST" duration-ms="1379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getContact -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:16 IST" name="getResult" finished-at="2025-10-22T14:49:16 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=getContact status=SUCCESS method=CP3_Telecom.getContact()[pri:7, instance:com.TelecomProject.CP3_Telecom@7817fd62] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="updateContact()[pri:8, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:16 IST" name="updateContact" finished-at="2025-10-22T14:49:17 IST" duration-ms="1387" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateContact -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:17 IST" name="getResult" finished-at="2025-10-22T14:49:17 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=updateContact status=SUCCESS method=CP3_Telecom.updateContact()[pri:8, instance:com.TelecomProject.CP3_Telecom@7817fd62] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="updateContactPatch()[pri:9, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:17 IST" name="updateContactPatch" finished-at="2025-10-22T14:49:18 IST" duration-ms="1438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateContactPatch -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:18 IST" name="getResult" finished-at="2025-10-22T14:49:18 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=updateContactPatch status=SUCCESS method=CP3_Telecom.updateContactPatch()[pri:9, instance:com.TelecomProject.CP3_Telecom@7817fd62] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="logoutUser()[pri:10, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:18 IST" name="logoutUser" finished-at="2025-10-22T14:49:20 IST" duration-ms="1331" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutUser -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:20 IST" name="getResult" finished-at="2025-10-22T14:49:20 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logoutUser status=SUCCESS method=CP3_Telecom.logoutUser()[pri:10, instance:com.TelecomProject.CP3_Telecom@7817fd62] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="tearDownReport()[pri:0, instance:com.TelecomProject.CP3_Telecom@7817fd62]" started-at="2025-10-22T14:49:20 IST" name="tearDownReport" finished-at="2025-10-22T14:49:21 IST" duration-ms="692" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownReport -->
+      </class> <!-- com.TelecomProject.CP3_Telecom -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
